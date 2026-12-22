@@ -1950,6 +1950,24 @@
       "source": "P-284 RU v7 13.11 опубликован.pdf",
       "tg_post": "https://t.me/jetmetrics/501",
       "published_at": "2026-11-13"
+    },
+    {
+      "id": "cs-140",
+      "title": "№130 — Энциклопедия одной метрики: средний доход на пользователя (ARPU)",
+      "internal_title": "Энциклопедия одной метрики: средний доход на пользователя (ARPU)",
+      "seo_description": "Как рассчитать ARPU с учётом всех активных пользователей, когда отслеживать показатель, какие драйверы проверять при его изменении и как интерпретировать сочетания с другими метриками.",
+      "tags": [
+        "diagnostics",
+        "drivers",
+        "metric-combination",
+        "interpretation",
+        "costs-profit"
+      ],
+      "pdf": "pdf/cs-140.pdf",
+      "thumb": "thumbs/cs-140.png",
+      "source": "jetmetrics-arpu-006-ru.pdf",
+      "tg_post": "https://t.me/jetmetrics/503",
+      "published_at": "2026-12-22"
     }
   ]
 }
