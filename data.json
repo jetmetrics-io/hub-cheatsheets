@@ -1968,6 +1968,24 @@
       "source": "jetmetrics-arpu-006-ru.pdf",
       "tg_post": "https://t.me/jetmetrics/503",
       "published_at": "2026-12-22"
+    },
+    {
+      "id": "cs-141",
+      "title": "№131 — 5 продвинутых способов декомпозировать выручку",
+      "internal_title": "5 продвинутых способов декомпозировать выручку",
+      "seo_description": "Как разобраться в изменении выручки. Пять схем показывают, как выделить частоту покупок, конверсию посетителей в покупателей, количество товаров в заказе, цену до скидок и долю SKU с продажами.",
+      "tags": [
+        "diagnostics",
+        "metric-trees",
+        "metric-combination",
+        "aov",
+        "cr"
+      ],
+      "pdf": "pdf/cs-141.pdf",
+      "thumb": "thumbs/cs-141.png",
+      "source": "jetmetrics-p285-revenue-ru.pdf",
+      "tg_post": "https://t.me/jetmetrics/504",
+      "published_at": "2026-12-22"
     }
   ]
 }
