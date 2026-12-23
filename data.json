@@ -1986,6 +1986,23 @@
       "source": "jetmetrics-p285-revenue-ru.pdf",
       "tg_post": "https://t.me/jetmetrics/504",
       "published_at": "2026-12-22"
+    },
+    {
+      "id": "cs-142",
+      "title": "№132 — Как объяснить 19 метрик коллеге",
+      "internal_title": "Как объяснить 19 метрик коллеге",
+      "seo_description": "19 примеров того, как объяснить конкретные значения метрик коллегам простым языком с учётом периода, базы расчёта и единицы измерения.",
+      "tags": [
+        "interpretation",
+        "dashboards",
+        "reporting",
+        "data-culture"
+      ],
+      "pdf": "pdf/cs-142.pdf",
+      "thumb": "thumbs/cs-142.png",
+      "source": "P-323-RU-6b5c99282deddfcd.pdf",
+      "tg_post": "https://t.me/jetmetrics/505",
+      "published_at": "2026-12-23"
     }
   ]
 }
