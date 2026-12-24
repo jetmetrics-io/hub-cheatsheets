@@ -1,5 +1,5 @@
 (function () {
-  // Files (data.json, PDFs, thumbnails) are always loaded from GitHub Pages,
+  // Files (data.json, PDFs, thumbnails) are always loaded from Object Storage,
   // regardless of where this script itself runs (standalone or embedded natively in Tilda).
   var ASSET_BASE = "https://jetmetrics-static.storage.yandexcloud.net/hub-cheatsheets/";
 
@@ -69,6 +69,21 @@
   function sortByNumberDesc(items) {
     return items.slice().sort(function (a, b) { return publicNum(b) - publicNum(a); });
   }
+
+  // Общий модуль может загрузиться как до библиотеки, так и после неё.
+  function pinFor(item, parent) {
+    if (!window.jmSaved || !parent) return;
+    var old = parent.querySelector('.jm-save-pin');
+    if (old) old.remove();
+    parent.appendChild(window.jmSaved.pin('cs:' + item.id, item.title));
+  }
+  window.addEventListener('jm:saved-ready', function () {
+    els.grid.querySelectorAll('[data-sheet]').forEach(function (thumb) {
+      var item = state.items.find(function (i) { return i.id === thumb.dataset.sheet; });
+      if (item) pinFor(item, thumb);
+    });
+    if (state.currentItem) pinFor(state.currentItem, els.lightboxShare.parentNode);
+  });
 
   fetch(ASSET_BASE + "data.json")
     .then(function (r) { return r.json(); })
@@ -227,6 +242,8 @@
       img.loading = "lazy";
       img.alt = item.title;
       thumbWrap.appendChild(img);
+      thumbWrap.dataset.sheet = item.id;
+      pinFor(item, thumbWrap);
       card.appendChild(thumbWrap);
 
       var body = document.createElement("div");
@@ -269,6 +286,7 @@
   function openLightbox(item, opts) {
     opts = opts || {};
     state.currentItem = item;
+    pinFor(item, els.lightboxShare.parentNode);
     els.lightboxImg.src = ASSET_BASE + item.thumb;
     els.lightboxImg.alt = item.title;
     renderTitle(els.lightboxTitle, item.title);
