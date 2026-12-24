@@ -2003,6 +2003,23 @@
       "source": "P-323-RU-6b5c99282deddfcd.pdf",
       "tg_post": "https://t.me/jetmetrics/505",
       "published_at": "2026-12-23"
+    },
+    {
+      "id": "cs-143",
+      "title": "№133 — Почему цифры в отчётах не сходятся? 10 причин",
+      "internal_title": "Почему цифры в отчётах не сходятся? 10 причин",
+      "seo_description": "Десять причин расхождений между отчётами: от разной формулы, единиц учёта и фильтров до пропусков, задержек, дублей и путаницы в названиях метрик. Для каждой причины — пример и способ профилактики.",
+      "tags": [
+        "diagnostics",
+        "mistakes",
+        "reporting",
+        "data-culture"
+      ],
+      "pdf": "pdf/cs-143.pdf",
+      "thumb": "thumbs/cs-143.png",
+      "source": "P-320-RU-f9c61739849fe4ea.pdf",
+      "tg_post": "https://t.me/jetmetrics/506",
+      "published_at": "2026-12-24"
     }
   ]
 }
