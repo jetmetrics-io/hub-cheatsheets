@@ -2020,6 +2020,22 @@
       "source": "P-320-RU-f9c61739849fe4ea.pdf",
       "tg_post": "https://t.me/jetmetrics/506",
       "published_at": "2026-12-24"
+    },
+    {
+      "id": "cs-144",
+      "title": "№134 — Как читать таблицу когорт",
+      "internal_title": "Как читать таблицу когорт",
+      "seo_description": "Как читать таблицу удержания по строкам, столбцам и диагоналям, чтобы проследить активность одной когорты, сравнить удержание на одинаковом сроке после привлечения и оценить активность разных когорт в одном календарном месяце.",
+      "tags": [
+        "retention",
+        "interpretation",
+        "diagnostics"
+      ],
+      "pdf": "pdf/cs-144.pdf",
+      "thumb": "thumbs/cs-144.png",
+      "source": "P-306-RU-6f219b7ecb338789.pdf",
+      "tg_post": "https://t.me/jetmetrics/508",
+      "published_at": "2026-12-30"
     }
   ]
 }
